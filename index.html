@@ -1,0 +1,145 @@
+<html>
+<body>
+
+    <style>
+        body{
+            opacity: 1;
+            background-color: black;
+            animation-name: bg;
+            animation-duration: 10s;
+        }
+        p{
+            color: red;
+            font-size: 25px;
+            font-family: Papyrus;
+            transition: 0.8s;
+            cursor: pointer;
+        }
+        p:hover{
+            font-size: 30px;
+            text-shadow: 1px 1px white;
+        }
+        .head{
+            display: flex;
+            align-items: flex-start;
+        }
+        
+        h6{
+            color: red;
+            font-family: Papyrus;
+        }
+        .title{
+            margin-left: 50px;
+            font-size: 40px;
+            text-decoration: dotted;
+            text-shadow: 1px 1px white;
+        }
+        .quote{
+            text-align: center;
+            font-size: 35px;
+            width: 800px;
+            height: 100px;
+            color: gray;
+            background-color: red;
+            border: 3px inset white;
+            padding: 40px 0px 0px;
+            margin-left: 200px;
+            text-shadow: 3px 3px black;
+        }
+        .container{
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+        }
+        .righttext{
+            width: 75%;
+            margin-left: 50px;
+            margin-top: 200px;
+        }
+        .leftimg{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-left: 80px;
+            margin-bottom: 80px;
+            width: 80%;
+            border: 5px outset red;
+        }
+        .bottom{
+            display: flex;
+            align-items: flex-start;
+        }
+        .name{
+             font-size: 80px;
+            font-family:'cursive';
+            color:red;
+            margin-left: 100px;
+            text-shadow: 1px 1px white;
+        }
+        .logo{
+            width: 280px;
+            height: 150px;
+            transition: 0.6s;
+            margin-left: 360px;
+        }
+        .logo:hover{
+            width: 300px;
+            height: 160px;
+        }
+        @keyframes bg {
+            0% {opacity: 0; background-color: red;}
+            50% {opacity: 0; background-color: red;} 
+            75% {opacity: 1; background-color:black;}
+            100% {opacity: 1; background-color: black;}
+        }
+    </style>
+
+   
+
+<div class="head">
+    <h6 class="title">ICT PETA 5</h6>
+    <h6 class="quote"><b>THE GUIDE SHALL LEAD THE WAY</b></h6>
+</div>
+
+<div class="container">
+
+<div class="leftimg">
+<img src="verg.webp" class="gaze">
+</div>
+    
+
+
+
+    <div class="righttext">
+   
+    <script type="text/javascript">
+        //addition
+        var a = parseInt(prompt("Enter your 1st number: "));
+        var b = parseInt(prompt("Enter your 2nd number: "));
+        var c = a+b;
+
+        var d = parseInt(prompt("Enter your 1st number: "));
+        var e = parseInt(prompt("Enter your 2nd number: "));
+        var f = d-e;
+
+        var g = parseInt(prompt("Enter your 1st number: "));
+        var h = parseInt(prompt("Enter your 2nd number: "));
+        var i = g*h;
+
+        var j = parseInt(prompt("Enter your 1st number: "));
+        var k = parseInt(prompt("Enter your 2nd number: "));
+        var l = j/k;
+        
+        document.write("<p> The sum of <u> " + a + " </u and <u> " + b + " </u> is <b> "+ c +" </b> <br><br></p>");
+        document.write("<p>The difference of <u> "+ d + "</u> and <u>" + e + "</u> is <b> " + f +" </b> <br><br></p>");
+        document.write("<p>The product of <u> "+ g + " </u> and <u> " + h + " </u> is <b> "+ i +" </b> <br><br></p>");
+        document.write("<p>The quotient of <u> "+ j + " </u> and <u> " + k + " </u> is <b> "+ l +" </b></p>");  
+</script>
+</div>
+</div>
+<div class="bottom">
+    <i class="name">THE RED GAZE</i>
+    <a href="https://limbuscompany.com/"><img src="https://static.wikia.nocookie.net/logopedia/images/a/ad/Limbus_Company_Logo.png/revision/latest?cb=20241205201026" alt="" class="logo"></a>
+</div>
+</body>
+</html>
